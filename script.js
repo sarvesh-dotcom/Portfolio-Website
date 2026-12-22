@@ -12,15 +12,17 @@
   var el = document.getElementById("typed");
   if (!el) return;
 
-  // Each line: { text, cls, pause } — cls "cmd" is green, "out" is muted grey.
-  var lines = [
-    { text: "> whoami", cls: "cmd" },
-    { text: "sarvesh_khanal :: entry-level cybersecurity analyst", cls: "out" },
-    { text: "> cat focus.txt", cls: "cmd" },
-    { text: "SIEM monitoring | log analysis | endpoint threat detection", cls: "out" },
-    { text: "> status --availability", cls: "cmd" },
-    { text: "OPEN TO SOC ANALYST ROLES / INTERNSHIPS — Kathmandu, Nepal", cls: "out" }
-  ];
+// Each line: { text, cls, pause } — cls "cmd" is green, "out" is muted grey.
+var lines = [
+  { text: "> whoami", cls: "cmd" },
+  { text: "sarvesh_khanal :: cybersecurity analyst", cls: "out" },
+  { text: "> cat focus.txt", cls: "cmd" },
+  { text: "CSOC operations | SIEM monitoring | threat hunting", cls: "out" },
+  { text: "> cat experience.txt", cls: "cmd" },
+  { text: "CSOC Analyst Trainee @ Vairav Tech", cls: "out" },
+  { text: "> status --current-role", cls: "cmd" },
+  { text: "MONITORING | INVESTIGATING | LEARNING", cls: "out" }
+];
 
   // Reduced motion: render everything instantly.
   if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
